@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## [v29.6.0](https://github.com/iodigital-com/php-code-sniffer-standard/releases/tag/v29.6.0) - 2026-12-29
+
 ### Added
 - Add support for PHP 8.6
 
